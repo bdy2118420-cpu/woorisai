@@ -1,0 +1,27 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.Prototype1" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/bg_gradient_end</item>
+        <item name="colorPrimaryVariant">@color/bg_gradient_start</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="android:statusBarColor">@color/purple_500</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <style name="Theme.Prototype1" parent="Base.Theme.Prototype1" />
+
+
+
+    <style name="Widget.App.TextView.Label" parent="Widget.MaterialComponents.TextView">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:layout_marginBottom">8dp</item>
+    </style>
+
+    <style name="Widget.App.BottomNavigationView" parent="Widget.MaterialComponents.BottomNavigationView">
+        <item name="itemIconTint">@color/selector_nav_item</item>
+        <item name="itemTextColor">@color/selector_nav_item</item>
+        <item name="backgroundTint">@android:color/white</item>
+        <item name="elevation">16dp</item>
+    </style>
+</resources>

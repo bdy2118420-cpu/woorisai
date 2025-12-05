@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@id/navigation_compatibility">
+
+    <fragment
+        android:id="@+id/navigation_compatibility"
+        android:name="com.team6.woorisai.CompatibilityFragment"
+        android:label="궁합"
+        tools:layout="@layout/fragment_compatibility">
+
+        <action
+            android:id="@+id/action_comp_to_normal"
+            app:destination="@id/navigation_normal_analysis"
+            app:enterAnim="@anim/nav_default_enter_anim"
+            app:exitAnim="@anim/nav_default_exit_anim"
+            app:popEnterAnim="@anim/nav_default_pop_enter_anim"
+            app:popExitAnim="@anim/nav_default_pop_exit_anim" />
+
+        <action
+            android:id="@+id/action_comp_to_celeb"
+            app:destination="@id/navigation_celeb_analysis"
+            app:enterAnim="@anim/nav_default_enter_anim"
+            app:exitAnim="@anim/nav_default_exit_anim"
+            app:popEnterAnim="@anim/nav_default_pop_enter_anim"
+            app:popExitAnim="@anim/nav_default_pop_exit_anim" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_normal_analysis"
+        android:name="com.team6.woorisai.NormalAnalysisFragment"
+        android:label="우리끼리 궁합"
+        tools:layout="@layout/fragment_normal_analysis">
+
+        <action
+            android:id="@+id/action_normal_to_result"
+            app:destination="@id/navigation_result"
+            app:enterAnim="@anim/nav_default_enter_anim"
+            app:exitAnim="@anim/nav_default_exit_anim"
+            app:popEnterAnim="@anim/nav_default_pop_enter_anim"
+            app:popExitAnim="@anim/nav_default_pop_exit_anim" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_celeb_analysis"
+        android:name="com.team6.woorisai.CelebAnalysisFragment"
+        android:label="유명인과 궁합"
+        tools:layout="@layout/fragment_celeb_analysis">
+
+        <action
+            android:id="@+id/action_celeb_to_result"
+            app:destination="@id/navigation_result"
+            app:enterAnim="@anim/nav_default_enter_anim"
+            app:exitAnim="@anim/nav_default_exit_anim"
+            app:popEnterAnim="@anim/nav_default_pop_enter_anim"
+            app:popExitAnim="@anim/nav_default_pop_exit_anim" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_result"
+        android:name="com.team6.woorisai.ResultFragment"
+        android:label="분석 결과"
+        tools:layout="@layout/fragment_result">
+
+        <argument
+            android:name="finalScore"
+            app:argType="float"
+            android:defaultValue="0.0" />
+        <argument
+            android:name="orgScore"
+            app:argType="float"
+            android:defaultValue="0.0" />
+        <argument
+            android:name="sal0Keywords"
+            app:argType="string[]" />
+        <argument
+            android:name="sal1Keywords"
+            app:argType="string[]" />
+        <argument
+            android:name="stressScore"
+            app:argType="float"
+            android:defaultValue="0.0" />
+        <argument
+            android:name="user1Name"
+            app:argType="string"
+            android:defaultValue="사용자 1" />
+        <argument
+            android:name="user2Name"
+            app:argType="string"
+            android:defaultValue="사용자 2" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_friends"
+        android:name="com.team6.woorisai.FriendsFragment"
+        android:label="친구"
+        tools:layout="@layout/fragment_friends" />
+
+    <fragment
+        android:id="@+id/navigation_leaderboard"
+        android:name="com.team6.woorisai.LeaderboardFragment"
+        android:label="리더보드"
+        tools:layout="@layout/fragment_leaderboard" >
+        <action
+            android:id="@+id/action_leaderboard_to_result"
+            app:destination="@id/navigation_result"
+            app:enterAnim="@anim/nav_default_enter_anim"
+            app:exitAnim="@anim/nav_default_exit_anim"
+            app:popEnterAnim="@anim/nav_default_pop_enter_anim"
+            app:popExitAnim="@anim/nav_default_pop_exit_anim" />
+
+    </fragment>
+
+</navigation>

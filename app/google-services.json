@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "805329684524",
+    "project_id": "woorisai-60d22",
+    "storage_bucket": "woorisai-60d22.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:805329684524:android:0dc4221a180f68648e2989",
+        "android_client_info": {
+          "package_name": "com.example.prototype1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCPC-b8JM9w_UNFcVwsl6q0VpsYf-fJrQM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:805329684524:android:58a9aa4987d645708e2989",
+        "android_client_info": {
+          "package_name": "com.team6.woorisai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCPC-b8JM9w_UNFcVwsl6q0VpsYf-fJrQM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

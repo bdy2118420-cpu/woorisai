@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/navigation_compatibility"
+        android:icon="@drawable/ic_heart"
+        android:title="궁합" />
+
+    <item
+        android:id="@+id/navigation_friends"
+        android:icon="@drawable/ic_users"
+        android:title="친구" />
+
+    <item
+        android:id="@+id/navigation_leaderboard"
+        android:icon="@drawable/ic_trophy"
+        android:title="리더보드" />
+</menu>
